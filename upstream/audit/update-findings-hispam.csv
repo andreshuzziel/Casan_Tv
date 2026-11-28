@@ -193,7 +193,7 @@ ESPN 2 Latin America Colombia (1080p),Sports,http://38.211.118.56:50002/play/a0f
 ESPN 3 Latin America (1080p),Sports,https://barinaslive1.boldmss.com/ESPN_3/ESPN_3.isml/ESPN_3.m3u8,tv-pago/adulto
 ESPN 3 Latin America Argentina,Sports,https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn3-mux/playlist.m3u8,tv-pago/adulto
 ESPN 4 Latin America (1080p),Sports,https://barinaslive1.boldmss.com/ESPN_4/ESPN_4.isml/ESPN_4.m3u8,tv-pago/adulto
-ESPN 5 Latin America (1080p),Sports,https://barinaslive1.boldmss.com/ESPN_5/ESPN_5.isml/ESPN_5.m3u8,tv-pago/adulto
+ESPN 5 Latin America (1080p),Sports,http://181.78.12.119:16123/play/ch19/index.m3u8,no-https;ip-directa;tv-pago/adulto
 ESPN 6 Latin America (1080p),Sports,https://barinaslive1.boldmss.com/ESPN_6/ESPN_6.isml/ESPN_6.m3u8,tv-pago/adulto
 ESPN 7 Latin America (1080p),Sports,https://barinaslive1.boldmss.com/ESPN_7/ESPN_7.isml/ESPN_7.m3u8,tv-pago/adulto
 ESPN Latin America (1080p),Sports,https://barinaslive1.boldmss.com/ESPN/ESPN.isml/ESPN.m3u8,tv-pago/adulto
@@ -353,7 +353,7 @@ PAT (1080p),General,http://158.172.155.130:8000/play/a0e6/index.m3u8,no-https;ip
 PBO (1080p),News,http://190.93.224.42/PBO/index.m3u8,no-https;ip-directa
 Picosa TV (720p),Music,http://45.167.2.101:8000/play/a0sd/index.m3u8,no-https;ip-directa
 Plim Plim (1080p),Animation;Kids,http://45.70.168.162:1503/play/a02a/index.m3u8,no-https;ip-directa
-Plus TLT (720p),Undefined,http://15.204.246.24:8080/PlusTLTHD/index.m3u8,no-https;ip-directa
+Plus TLT (720p),Undefined,http://190.181.61.93:8000/play/a007/index.m3u8,no-https;ip-directa
 Pluto TV A La Mexicana,Movies,https://jmp2.uk/plu-5dfcde52d28b09000a42d7a2.m3u8,vod-no-autorizado
 Pluto TV Aventura,Series,https://jmp2.uk/plu-5ddc266f80e3550009136843.m3u8,vod-no-autorizado
 Pluto TV Cine Accion,Movies,https://jmp2.uk/plu-5dcb62e63d4d8f0009f36881.m3u8,vod-no-autorizado
@@ -486,8 +486,6 @@ TNT Latin America (1080p),Undefined,http://45.171.64.30:6060/play/a03i/index.m3u
 TNT Latin America Argentina (1080p),Undefined,http://45.134.141.161:2200/ARG/TNT/index.m3u8,no-https;ip-directa
 TNT Latin America Colombia (1080p),Undefined,http://181.78.211.244:8005/play/a09g/index.m3u8,no-https;ip-directa
 TNT Novelas (1080p),Series,http://158.172.155.130:8000/play/a0at/index.m3u8,no-https;ip-directa;vod-no-autorizado
-TNT Novelas Colombia (1080p),Series,http://190.61.47.54:8000/play/a02f/index.m3u8,no-https;ip-directa;vod-no-autorizado
-TNT Novelas ColombiaHD (1080p),Series,http://181.78.79.131:8000/play/a0na,no-https;ip-directa;vod-no-autorizado
 TNT Series Latin America (1080p),Series,http://168.196.127.137:6001/play/a095/index.m3u8,no-https;ip-directa;vod-no-autorizado
 TNT Series Latin America South,Series,https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/TNTseries.stream/chunks.m3u8,vod-no-autorizado
 TNT Sports (Argentina),Sports,http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/86.m3u8,no-https;ip-directa;tv-pago/adulto
@@ -496,8 +494,6 @@ TNT Sports (Chile) (480p),Sports,http://205.235.6.29:8000/play/a0xa/index.m3u8,n
 TNT Sports Premium ArgentinaHD (1080p),Sports,http://181.78.79.131:8000/play/a0q9,no-https;ip-directa;tv-pago/adulto
 TNT Sports Premium HD,Sports,https://play-fulltv.com.ar/playtvpre/tntsportschile.m3u8,tv-pago/adulto
 Tooncast (1080p),Animation;Kids,http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/69.m3u8,no-https;ip-directa
-Tooncast Argentina (720p),Animation;Kids,http://45.134.141.161:2200/ARG/Tooncast/index.m3u8,no-https;ip-directa
-Tooncast SouthAmerica (480p),Animation;Kids,http://190.61.42.218:9000/play/a06i/index.m3u8,no-https;ip-directa
 Top Latino TV,Music,http://38.87.224.20:2220/play/a02b/index.m3u8,no-https;ip-directa
 Transmedia Television Morelia (614p) [Geo-blocked],Undefined,http://streamingcws20.com:1935/tmtv/videotmtv/playlist.m3u8,no-https
 Trece (Colombia) (1080p),General,http://190.60.46.228:8888/play/a030/index.m3u8,no-https;ip-directa
@@ -551,6 +547,7 @@ Ve Plus (720p),Entertainment,http://186.148.196.100:8000/play/a01d,no-https;ip-d
 Ve Plus Panregional (1080p),Entertainment,http://190.61.114.186:8000/play/a03i/index.m3u8,no-https;ip-directa
 Vea Canal (720p),Undefined,http://181.78.106.127:5000/play/ca090/index.m3u8,no-https;ip-directa
 Venevision (576p),General,http://181.78.8.199:8000/play/a0if/index.m3u8,no-https;ip-directa
+Venezolana de Television (480p),General,http://200.59.191.177:8000/play/a0l5/index.m3u8,no-https;ip-directa
 Via X (576p),Undefined,http://45.170.130.224:8000/play/a025/index.m3u8,no-https;ip-directa
 VitoTVO (1080p),Undefined,http://iptv.vitotvo.video.makrodigital.com:8081/vitotvo/iptv/playlist.m3u8,no-https
 VivaTV (1080p),General,http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/vivatv.stream/playlist.m3u8,no-https
@@ -566,7 +563,7 @@ Warner Channel Mexico (1080p) [Geo-blocked],Movies,http://15.204.246.24:8080/War
 Warner Channel South,Movies,http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/68.m3u8,no-https;ip-directa;tv-pago/adulto;vod-no-autorizado
 Willax TV (1080p),General,http://190.93.224.42/WILLAX/index.m3u8,no-https;ip-directa
 Win Sports (1080p),Sports,http://138.121.15.230:9002/WIN-SPORT/index.m3u8,no-https;ip-directa;tv-pago/adulto
-Win+ Futbol (1080p),Sports,http://181.78.12.119:16123/play/ch19/index.m3u8,no-https;ip-directa
+Win+ Futbol (1080p),Sports,http://190.61.42.218:9000/play/a01s/index.m3u8,no-https;ip-directa
 XperTV (1080p),Entertainment,http://45.163.139.42:8000/play/a02x/index.m3u8,no-https;ip-directa
 Xtrema Accion,Movies,https://stmv6.voxtvhd.com.br/cineaccion/cineaccion/playlist.m3u8,vod-no-autorizado
 Xtrema Cartoons,Animation;Kids,https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8,tv-pago/adulto
