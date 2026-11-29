@@ -15,7 +15,7 @@ Adrenalina Pura TV (720p),Movies,https://jmp2.uk/plu-61b793ccf571b80007b7a610.m3
 Adult Swim West [Not 24/7;Geo-blocked],Entertainment,https://turnerlive.warnermediacdn.com/hls/live/2023185/aswest/noslate/VIDEO_1_5128000.m3u8,tv-pago/adulto
 Alcarria TV (576p) [Not 24/7],General,http://217.182.77.27/live/alcarriatv-livestream.m3u8,no-https;ip-directa
 Allegro HD (1080p),Music,http://158.172.155.130:8000/play/a0dn/index.m3u8,no-https;ip-directa
-AlternaTV (720p) [Not 24/7],Culture;Documentary;Entertainment;General;Movies;Music,https://tv.alterna.ar/stream/hls/live.m3u8,vod-no-autorizado
+AlternaTV (720p) [Not 24/7],Culture;Documentary;Entertainment;General;Movies;Music,https://tv.alterna.ar/web/live.m3u8,vod-no-autorizado
 AMC en Espanol (1080p),Entertainment,https://amc-amcespanol-1-us.vizio.wurl.tv/playlist.m3u8,tv-pago/adulto
 AMC Latin America (1080p),Movies,http://15.204.246.24:8080/AMCHD/index.m3u8,no-https;ip-directa;tv-pago/adulto;vod-no-autorizado
 AMC Series Latin America (1080p),Series,http://45.171.64.30:6060/play/a005/index.m3u8,no-https;ip-directa;tv-pago/adulto;vod-no-autorizado
@@ -94,7 +94,6 @@ Canal 12 (Nicaragua) (576p),General,http://45.228.234.9:8000/play/a06s/index.m3u
 Canal 12 Valledupar (1080p),General,http://181.78.8.199:8000/play/a0e4/index.m3u8,no-https;ip-directa
 Canal 13 (Chile) (1080p),General,http://15.204.246.24:8080/Canal13HD/index.m3u8,no-https;ip-directa
 Canal 13 (Guatemala) (720p),General,http://168.196.127.137:6001/play/a064/index.m3u8,no-https;ip-directa
-Canal 13 Chiquimula (1080p),General,https://www.tl.com.gt/live.php?file=0.m3u8,url-sospechosa
 Canal 13 La Rioja (480p),Undefined,http://arcast.net:1935/mp/mp/playlist.m3u8,no-https
 Canal 56 Quiero TV (720p),General,http://45.5.118.152:8000/play/a08z/index.m3u8,no-https;ip-directa
 Canal 63 TV Catolico Corinto (720p),Religious,http://167.249.23.102:8000/play/TvCatolico_CO/index.m3u8,no-https;ip-directa
@@ -222,14 +221,10 @@ Encuentro (720p),Culture,http://138.59.227.20:8000/play/a05s/index.m3u8,no-https
 Enlace (1080p),Religious,http://45.5.117.57:8999/play/a01c/index.m3u8,no-https;ip-directa
 Enlace Television (1080p),General,http://181.78.12.119:16123/play/ch33/index.m3u8,no-https;ip-directa
 ESNE TV (720p),Religious,http://168.196.127.137:6001/play/a071/index.m3u8,no-https;ip-directa
-ESPN 2 Latin America (1080p),Sports,https://barinaslive1.boldmss.com/ESPN_2/ESPN_2.isml/ESPN_2.m3u8,tv-pago/adulto
 ESPN 2 Latin America Argentina,Sports,https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn2-mux/playlist.m3u8,tv-pago/adulto
 ESPN 2 Latin America Colombia (1080p),Sports,http://38.211.118.56:50002/play/a0fa/index.m3u8,no-https;ip-directa;tv-pago/adulto
-ESPN 3 Latin America (1080p),Sports,https://barinaslive1.boldmss.com/ESPN_3/ESPN_3.isml/ESPN_3.m3u8,tv-pago/adulto
 ESPN 3 Latin America Argentina,Sports,https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn3-mux/playlist.m3u8,tv-pago/adulto
-ESPN 4 Latin America (1080p),Sports,https://barinaslive1.boldmss.com/ESPN_4/ESPN_4.isml/ESPN_4.m3u8,tv-pago/adulto
 ESPN 5 Latin America (1080p),Sports,http://181.78.12.119:16123/play/ch19/index.m3u8,no-https;ip-directa;tv-pago/adulto
-ESPN 6 Latin America (1080p),Sports,https://barinaslive1.boldmss.com/ESPN_6/ESPN_6.isml/ESPN_6.m3u8,tv-pago/adulto
 ESPN 7 Latin America (1080p),Sports,https://barinaslive1.boldmss.com/ESPN_7/ESPN_7.isml/ESPN_7.m3u8,tv-pago/adulto
 ESPN Deportes HD (720p),Sports,http://168.228.44.241:9998/play/a0dz/index.m3u8,no-https;ip-directa;tv-pago/adulto
 ESPN Latin America (1080p),Sports,https://barinaslive1.boldmss.com/ESPN/ESPN.isml/ESPN.m3u8,tv-pago/adulto
@@ -514,6 +509,7 @@ Sony Channel Andes (1080p),Undefined,http://15.204.246.24:8080/SonyHD/index.m3u8
 Sony Movies Latin America (720p),Movies,http://15.204.246.24:8080/SonyMoviesHD/index.m3u8,no-https;ip-directa;vod-no-autorizado
 Space (1080p),Undefined,http://45.171.64.30:6060/play/a04n/index.m3u8,no-https;ip-directa
 SportsMax News (1080p),Sports,http://181.79.86.130:8000/play/a081/index.m3u8,no-https;ip-directa
+Squirrel 2 (576p),Series,https://squirrel.cdn.plenitas.pro/squirreldos/hls/master.m3u8,vod-no-autorizado
 Squirrel (576p),Movies;Series,https://cdn78-at.azotosolutions.com/cdnedge39/Canale1/master.m3u8,vod-no-autorizado
 Star Channel (Chile) (720p),Movies;Series,http://138.121.15.230:9002/STAR-CHANNEL/index.m3u8,no-https;ip-directa;vod-no-autorizado
 Star Channel (Colombia) (1080p),Movies;Series,http://190.61.47.54:8000/play/a035/index.m3u8,no-https;ip-directa;vod-no-autorizado
