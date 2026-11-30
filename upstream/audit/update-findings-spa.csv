@@ -29,8 +29,6 @@ Animal Planet Latin America HD (720p) [Geo-blocked],Documentary,http://15.204.24
 Antena 1 (Peru) (1080p),General,http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/antenauno.stream/playlist.m3u8,no-https
 ANTV (Venezuela) (720p),Legislative,http://181.78.8.199:8000/play/a0fo/index.m3u8,no-https;ip-directa
 Asi es mi Pueblo TV (720p),General,http://190.181.61.93:8000/play/a00g/index.m3u8,no-https;ip-directa
-Atreseries (480p),Series,https://cdn.jsdelivr.net/gh/Ignac16/voxel-tv@main/src/constants/channels/a3s.mpd,vod-no-autorizado
-Atreseries HD (1080p),Series,https://ignac16.github.io/voxel-tv-streams/a3s.mpd,vod-no-autorizado
 ATV (Peru) (1080p),General,http://190.93.224.42/ATV/index.m3u8,no-https;ip-directa
 ATV Sur (1080p),General,http://190.93.224.42/ATV-SUR/index.m3u8,no-https;ip-directa
 ATV+ (1080p),News,http://45.171.108.253:8888/ATV/index.m3u8,no-https;ip-directa
@@ -163,6 +161,7 @@ Cosmos Tv SD,Movies;News,https://canaletaplus.com:3922/live/cosmoslive.m3u8,vod-
 CromTV (1080p) [Not 24/7],General,https://fox.hostlagarto.com:8081/cromtv/tracks-v1a1/mono.m3u8,tv-pago/adulto
 CSI: Miami LatAm,Series,https://jmp2.uk/plu-63eb9255c111bc0008fe6ec4.m3u8,vod-no-autorizado
 CTV (Bolivia) (1080p),General,http://15.204.246.24:8080/CTVHD/index.m3u8,no-https;ip-directa
+Cubavision (1080p),General,http://103.165.207.108:8000/play/a01q/index.m3u8,no-https;ip-directa
 Cubavision Internacional (1080p),General,http://90.183.52.46:4000/play/a04a/index.m3u8,no-https;ip-directa
 Curro Jimenez,Series,https://jmp2.uk/plu-5f1acd36779de70007a680d1.m3u8,vod-no-autorizado
 CVA TV (480p) [Not 24/7],General,http://190.124.161.21:8086/cvatv/live.m3u8,no-https;ip-directa
@@ -223,11 +222,14 @@ Enlace Television (1080p),General,http://181.78.12.119:16123/play/ch33/index.m3u
 ESNE TV (720p),Religious,http://168.196.127.137:6001/play/a071/index.m3u8,no-https;ip-directa
 ESPN 2 Latin America Argentina,Sports,https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn2-mux/playlist.m3u8,tv-pago/adulto
 ESPN 2 Latin America Colombia (1080p),Sports,http://38.211.118.56:50002/play/a0fa/index.m3u8,no-https;ip-directa;tv-pago/adulto
+ESPN 3 Latin America (1080p),Sports,https://360tv-live1.boldmss.com/ESPN_3/ESPN_3.isml/ESPN_3.m3u8,tv-pago/adulto
 ESPN 3 Latin America Argentina,Sports,https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn3-mux/playlist.m3u8,tv-pago/adulto
+ESPN 4 Latin America (1080p),Sports,https://360tv-live1.boldmss.com/ESPN_4/ESPN_4.isml/ESPN_4.m3u8,tv-pago/adulto
 ESPN 5 Latin America (1080p),Sports,http://181.78.12.119:16123/play/ch19/index.m3u8,no-https;ip-directa;tv-pago/adulto
+ESPN 6 Latin America (1080p),Sports,https://360tv-live1.boldmss.com/ESPN_6/ESPN_6.isml/ESPN_6.m3u8,tv-pago/adulto
 ESPN 7 Latin America (1080p),Sports,https://barinaslive1.boldmss.com/ESPN_7/ESPN_7.isml/ESPN_7.m3u8,tv-pago/adulto
 ESPN Deportes HD (720p),Sports,http://168.228.44.241:9998/play/a0dz/index.m3u8,no-https;ip-directa;tv-pago/adulto
-ESPN Latin America (1080p),Sports,https://barinaslive1.boldmss.com/ESPN/ESPN.isml/ESPN.m3u8,tv-pago/adulto
+ESPN Latin America (1080p),Sports,https://360tv-live1.boldmss.com/ESPN/ESPN.isml/ESPN.m3u8,tv-pago/adulto
 ESPN Latin America Argentina,Sports,https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn-mux/chunks.m3u8,tv-pago/adulto
 ESPN Latin America Colombia (1080p),Sports,http://181.78.211.244:8005/play/a08q/index.m3u8,no-https;ip-directa;tv-pago/adulto
 ESPN Latin America Mexico,Sports,https://lilac19.pontiscloud.com/live/gt/ESPN/index.m3u8,tv-pago/adulto
@@ -458,6 +460,7 @@ Pluto TV Zombies,Movies;Series,https://jmp2.uk/plu-65786888b228b7000843ad9a.m3u8
 Poder de Dios TV (1080p),Religious,http://15.204.246.24:8080/PoderdeDiosHD/index.m3u8,no-https;ip-directa
 Popcorn Central (1080p),Movies,https://oly-ftvpc.otteravision.com/oly/ftvpc/ftvpc.m3u8,vod-no-autorizado
 Popu TV (1080p),Entertainment,http://190.108.83.69:8000/play/a070/index.m3u8,no-https;ip-directa
+Primired (1080p) [Not 24/7],Entertainment;Movies;Series,https://cdn.40mediagroup.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8,vod-no-autorizado
 Productiva TV (1080p),Outdoor,http://190.128.214.97:64333/play/a04i/index.m3u8,no-https;ip-directa
 Quiero Musica en mi Idioma (1080p),Music,http://158.172.155.130:8000/play/a00a/index.m3u8,no-https;ip-directa
 Quince UCR (720p) [Not 24/7],Undefined,http://163.178.170.127:1935/quinceucr/quinceucr/playlist.m3u8,no-https;ip-directa
