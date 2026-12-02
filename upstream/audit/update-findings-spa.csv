@@ -35,8 +35,6 @@ ATV+ (1080p),News,http://45.171.108.253:8888/ATV/index.m3u8,no-https;ip-directa
 Aunar (1080p),Culture;Travel,http://190.128.214.97:64333/play/a057/index.m3u8,no-https;ip-directa
 Aurora Media Films (720p),Movies,https://cdn.streamhispanatv.net:3417/live/auroramflive.m3u8,vod-no-autorizado
 AVI Rewind (1080p),Movies,http://45.70.201.81:8000/play/a010/index.m3u8,no-https;ip-directa;vod-no-autorizado
-AXN (Spain) (1080p),Movies,https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4238619703,tv-pago/adulto;vod-no-autorizado
-AXN (Spain) HD (1080p),Movies,http://90.170.214.40:9700/stream/avatel/axn/master.m3u8,no-https;ip-directa;tv-pago/adulto;vod-no-autorizado
 AXN Latin America (1080p),Movies,http://138.121.15.230:9002/AXN/index.m3u8,no-https;ip-directa;tv-pago/adulto;vod-no-autorizado
 AXN Latin America Andes (1080p),Movies,http://181.78.8.199:8000/play/a0cu/index.m3u8,no-https;ip-directa;tv-pago/adulto;vod-no-autorizado
 AXN Latin America South,Movies,http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/10.m3u8,no-https;ip-directa;tv-pago/adulto;vod-no-autorizado
@@ -57,7 +55,7 @@ Bandamax (1080p),Music,http://181.78.106.127:5000/play/ca064/index.m3u8,no-https
 BBC Drama (1080p),Series,https://amg00793-amg00793c40-rakuten-es-5444.playouts.now.amagi.tv/playlist.m3u8,vod-no-autorizado
 beIN SPORTS XTRA en Espanol (1080p),Sports,https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8,tv-pago/adulto
 Bethel Colombia (720p),Religious,http://138.121.15.230:9002/BETHEL/index.m3u8,no-https;ip-directa
-Boing (Spain) (1080p),Kids,http://90.170.214.40:9700/stream/avatel/boing/master.m3u8,no-https;ip-directa
+Boing (Spain),Kids,http://digisat.ddns.net:4022/udp/239.0.5.177:8208,no-https
 Bolivia TV (1080p),General,http://190.181.61.93:8000/play/a001/index.m3u8,no-https;ip-directa
 Bolivision (1080p),General,http://190.181.61.93:8000/play/a00j/index.m3u8,no-https;ip-directa
 Bom Cine (576p),Movies,https://cdn78-at.azotosolutions.com/cdnedge39/Canale3/master.m3u8,vod-no-autorizado
@@ -77,12 +75,10 @@ Canal 5 (Mexico) XET-TDT (1080p),General,http://45.5.118.152:8000/play/a03i/inde
 Canal 5 (Uruguay) (720p),General,https://tinyurl.com/canal5uy,url-sospechosa
 Canal 5 El Lider (720p),General,http://186.33.26.18:8000/play/a0s4/index.m3u8,no-https;ip-directa
 Canal 6 (Costa Rica) (720p),General,http://45.5.118.188:8000/play/a02x/index.m3u8,no-https;ip-directa
-Canal 6 (El Salvador) (720p),General,http://45.167.2.101:8000/play/a0qs/index.m3u8,no-https;ip-directa
 Canal 6 (Nicaragua) (480p) [Not 24/7],General,http://138.117.4.70:8075/Canal06_CooTel/playlist.m3u8,no-https;ip-directa
 Canal 7 (720p),General,http://181.119.177.253:8000/play/a03n/index.m3u8,no-https;ip-directa
 Canal 8 Mar del Plata (720p) [Not 24/7],Undefined,https://canal8mdq.unpocodeawita.workers.dev,no-https
 Canal 8 Sincelejo (720p),General,http://181.78.21.38:8000/play/a0df/index.m3u8,no-https;ip-directa
-Canal 9 La Union (1080p),General,http://45.167.2.101:8000/play/a0r5/index.m3u8,no-https;ip-directa
 Canal 9 Resistencia (720p),General,http://coninfo.net:1935/9linklivert/smil:9linkmultibr.smil/playlist.m3u8,no-https
 Canal 10 Cancun (720p) [Not 24/7],Undefined,http://stream2.dynalias.com:1935/live/tvlive1/playlist.m3u8,no-https
 Canal 11 (Costa Rica) (720p),General,http://45.5.117.188:8000/play/a02w/index.m3u8,no-https;ip-directa
@@ -152,16 +148,15 @@ CNC Medellin (1080p),General,http://138.94.3.106:8000/play/a02o/index.m3u8,no-ht
 CNN en Espanol (1080p),News,https://amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv/playlist.m3u8,tv-pago/adulto
 CNN International Latin America (1080p),News,http://168.228.44.241:9997/play/a073/index.m3u8,no-https;ip-directa;tv-pago/adulto
 Colombeia (576p),Education,http://200.59.191.177:8000/play/a0la/index.m3u8,no-https;ip-directa
-Comedy Central (Spain) (1080p),Comedy,http://90.170.214.40:9700/stream/avatel/comedycentral/master.m3u8,no-https;ip-directa
 Comedy Central Latin America (1080p),Comedy,http://190.93.224.42/COMEDY-CENTRAL/index.m3u8,no-https;ip-directa
 Comercio TV (1080p),General,http://45.70.201.81:8000/play/a014/index.m3u8,no-https;ip-directa
+Concert Channel (720p),Music,http://45.167.1.138:8000/play/a04i,no-https;ip-directa
 Corazon TV (720p),Music,http://181.79.86.130:8000/play/a05d/index.m3u8,no-https;ip-directa
 Cosmos Tv,Movies;News,https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8,vod-no-autorizado
 Cosmos Tv SD,Movies;News,https://canaletaplus.com:3922/live/cosmoslive.m3u8,vod-no-autorizado
 CromTV (1080p) [Not 24/7],General,https://fox.hostlagarto.com:8081/cromtv/tracks-v1a1/mono.m3u8,tv-pago/adulto
 CSI: Miami LatAm,Series,https://jmp2.uk/plu-63eb9255c111bc0008fe6ec4.m3u8,vod-no-autorizado
 CTV (Bolivia) (1080p),General,http://15.204.246.24:8080/CTVHD/index.m3u8,no-https;ip-directa
-Cubavision (1080p),General,http://103.165.207.108:8000/play/a01q/index.m3u8,no-https;ip-directa
 Cubavision Internacional (1080p),General,http://90.183.52.46:4000/play/a04a/index.m3u8,no-https;ip-directa
 Curro Jimenez,Series,https://jmp2.uk/plu-5f1acd36779de70007a680d1.m3u8,vod-no-autorizado
 CVA TV (480p) [Not 24/7],General,http://190.124.161.21:8086/cvatv/live.m3u8,no-https;ip-directa
@@ -172,7 +167,6 @@ De Pelicula Latin America (1080p),Movies,http://15.204.196.147:22880/RECEPCION-D
 De Pelicula Plus (1080p),Movies,http://200.115.120.1:8000/play/ca030/index.m3u8,no-https;ip-directa;vod-no-autorizado
 De Pelicula US (720p),Movies,http://138.121.15.230:9002/DEPELICULA/index.m3u8,no-https;ip-directa;vod-no-autorizado
 DeporTV (1080p),Sports,http://158.172.155.130:8000/play/a09y/index.m3u8,no-https;ip-directa
-DHE (1080p),Movies,http://15.204.246.24:8080/DHEHD/index.m3u8,no-https;ip-directa;vod-no-autorizado
 Discovery Channel Latin America (1080p),Entertainment,http://45.171.64.30:6060/play/a032/index.m3u8,no-https;ip-directa;tv-pago/adulto
 Discovery Channel Latin America South,Entertainment,http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/20.m3u8,no-https;ip-directa;tv-pago/adulto
 Discovery Home & Health Latin America South,Lifestyle,http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/39.m3u8,no-https;ip-directa;tv-pago/adulto
@@ -263,7 +257,6 @@ GAMTV.cr (720p),General,https://v2.azulstream.com:8081/gamtv/gamtv/index.m3u8,tv
 Gigavision (1080p),Undefined,http://158.172.155.130:8000/play/a0e7/index.m3u8,no-https;ip-directa
 Gigavision La Paz (1080p),Undefined,http://190.181.61.93:8000/play/a00i/index.m3u8,no-https;ip-directa
 Global TV (Peru) (1080p),General,http://190.93.224.42/GLOBAL/index.m3u8,no-https;ip-directa
-GoGoPlayTV (720p),General,http://190.181.61.93:8000/play/a00d/index.m3u8,no-https;ip-directa
 Golden (1080p),Undefined,http://15.204.196.147:22880/RECEPCION-GOLDEN_LAT-FHD/video.m3u8,no-https;ip-directa;tv-pago/adulto
 Golden Edge (1080p),Undefined,http://15.204.196.147:22880/RECEPCION-GOLDEN_EDGE-LATAM-FHD/video.m3u8,no-https;ip-directa;tv-pago/adulto
 Golden Plus (1080p),Undefined,http://45.5.118.152:8000/play/a03p/index.m3u8,no-https;ip-directa;tv-pago/adulto
@@ -280,7 +273,6 @@ HBO Mundi Latin America,Movies,https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/cin
 HBO Pop Latin America (1080p) [Geo-blocked],Comedy,http://15.204.246.24:8080/HBOPOPHD/index.m3u8,no-https;ip-directa;tv-pago/adulto
 HBO Xtreme Latin America,Movies;Series,http://181.78.61.202:8000/play/a02a,no-https;ip-directa;tv-pago/adulto;vod-no-autorizado
 HBO+ Latin America (1080p),Undefined,http://45.134.141.161:2200/ARG/HBO_HD/index.m3u8,no-https;ip-directa;tv-pago/adulto
-HCH (720p),News,http://45.228.234.9:8000/play/a06t/index.m3u8,no-https;ip-directa
 HGTV Latin America (1080p),Lifestyle,http://38.87.224.19:2220/play/a01p/index.m3u8,no-https;ip-directa
 History 2 Latin America (1080p),Documentary,http://138.121.15.230:9002/HISTORY-2/index.m3u8,no-https;ip-directa;tv-pago/adulto
 History Latin America (1080p),Documentary,http://15.204.246.24:8080/HistoryHD/index.m3u8,no-https;ip-directa;tv-pago/adulto
@@ -340,7 +332,6 @@ Meganoticias Ahora (1080p),News,http://15.204.196.147:22880/MEGANOTICIA-MEGAMEDI
 Megavision Canal 19 (720p),General,http://45.167.1.138:8000/play/a02b,no-https;ip-directa
 MegaVision TV (480p),General,http://server3.prostudionetwork.com:1943/megavision/MV/playlist.m3u8,no-https
 Meridiano TV (576p),Sports,http://181.78.8.199:8000/play/a0fr/index.m3u8,no-https;ip-directa
-Mi Extrana Obsesion,Series,https://jmp2.uk/plu-60e4573c9f963e00077ecf25.m3u8,vod-no-autorizado
 Mi Musica Hits (720p),Music,http://38.188.186.47:4000/play/a04n/index.m3u8,no-https;ip-directa
 Mi Musica Popular (1080p),Music,http://45.226.205.96:48000/play/a0f8/index.m3u8,no-https;ip-directa
 Mi Musica Reggaeton (1080p),Music,http://181.78.12.119:16123/play/ch53/index.m3u8,no-https;ip-directa
@@ -348,7 +339,6 @@ Mi Musica Romantica (1080p),Music,http://168.228.44.241:9999/play/a054/index.m3u
 Mi Musica Salsa (1080p),Music,http://38.134.250.110:8000/play/a02m/index.m3u8,no-https;ip-directa
 Misterios sin resolver,Series,https://jmp2.uk/plu-5f610042272f68000867685b.m3u8,vod-no-autorizado
 MiTV (1080p),Entertainment,http://190.128.214.97:64333/play/a02w/index.m3u8,no-https;ip-directa
-Mizpa TV (1080p),Religious,http://45.167.2.101:8000/play/a0r7/index.m3u8,no-https;ip-directa
 Monumental TV (1080p),General,http://190.128.214.97:64333/play/a046/index.m3u8,no-https;ip-directa
 Morazan TV (720p),General,http://45.167.2.138:8000/play/a0o4/index.m3u8,no-https;ip-directa
 Movistar Deportes (1080p),Sports,http://195.178.110.110/movistar/index.m3u8,no-https;ip-directa;tv-pago/adulto
@@ -363,7 +353,6 @@ MTV Drag LatAm,Entertainment,https://jmp2.uk/plu-64510d3ad3fdde00080951f2.m3u8,t
 MTV Embarazada a los 16,Entertainment,https://jmp2.uk/plu-5f98537a5a4341000733aefe.m3u8,tv-pago/adulto
 MTV en Espanol,Entertainment,https://jmp2.uk/plu-5cf96d351652631e36d4331f.m3u8,tv-pago/adulto
 MTV Flow Latino LatAm (720p),Music,https://jmp2.uk/plu-62b218fc511d4b00070ddc0c.m3u8,tv-pago/adulto
-MTV Geordies,Entertainment,https://jmp2.uk/plu-627d3176d7dfa500077042f1.m3u8,tv-pago/adulto
 MTV Jerseys,Entertainment,https://jmp2.uk/plu-62ac3d7dc23b400008ae5b5a.m3u8,tv-pago/adulto
 MTV Latin America (1080p),Entertainment,http://15.204.246.24:8080/MTVHD/index.m3u8,no-https;ip-directa;tv-pago/adulto
 MTV Originals,Entertainment,https://jmp2.uk/plu-5f1aadf373bed3000794d1d7.m3u8,tv-pago/adulto
@@ -387,8 +376,6 @@ Neo TV (Peru) (720p),Entertainment,http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/
 NET TV (1080p),General,http://45.226.205.96:48000/play/a09p/index.m3u8,no-https;ip-directa
 Next HD (480p),Movies;Music,https://live.enhdtv.com:19360/nexthd/nexthd.m3u8,vod-no-autorizado
 NG Federal (720p),General,http://www.coninfo.net:1935/tvlink/live/playlist.m3u8,no-https
-Nickelodeon (Spain),Kids,http://90.170.214.40:9700/stream/avatel/nickelodeon/master.m3u8,no-https;ip-directa
-Nickelodeon (Spain) HD (1080p),Kids,http://90.170.214.40:9700/stream/avatel/nickelodeonhd/master.m3u8,no-https;ip-directa
 Nickelodeon Latin America (1080p),Kids,http://181.78.79.131:8000/play/a0qm,no-https;ip-directa
 Nortevision (1080p),Undefined,http://amaru.dyndns.org:8870/1.m3u8,no-https
 Novelisima (1080p),Series,http://138.59.177.78:9999/play/a0gg/index.m3u8,no-https;ip-directa;vod-no-autorizado
@@ -408,7 +395,6 @@ Pasiones Latin America (1080p),Entertainment,http://15.204.246.24:8080/PasionesH
 PAT (1080p),General,http://158.172.155.130:8000/play/a0e6/index.m3u8,no-https;ip-directa
 PBO (1080p),News,http://190.93.224.42/PBO/index.m3u8,no-https;ip-directa
 Persiana Latino,Movies,https://latinohls.persiana.live/hls/stream.m3u8,vod-no-autorizado
-Picosa TV (720p),Music,http://45.167.2.101:8000/play/a0sd/index.m3u8,no-https;ip-directa
 Plim Plim (1080p),Animation;Kids,http://45.70.168.162:1503/play/a02a/index.m3u8,no-https;ip-directa
 Pluto TV A La Mexicana,Movies,https://jmp2.uk/plu-5dfcde52d28b09000a42d7a2.m3u8,vod-no-autorizado
 Pluto TV Aventura,Series,https://jmp2.uk/plu-5ddc266f80e3550009136843.m3u8,vod-no-autorizado
@@ -470,11 +456,6 @@ Radio Universal (720p),General,https://videostream.chileservidores.com:8081/univ
 Radiocanal (1080p),General,http://204.199.3.2/.m3u8,no-https;ip-directa
 Radiola TV (1080p),Music,http://158.172.217.18:8000/play/a01k/index.m3u8,no-https;ip-directa
 Radiotele (352p),General,http://linkrt.ddns.net:8080/hls/rtmorelia_MID.m3u8,no-https
-Rakuten TV Action Movies (1080p),Movies,https://a9c57ec7ec5e4b7daeacc6316a0bb404.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6069/master.m3u8,vod-no-autorizado
-Rakuten TV Comedy Movies (1080p),Movies,https://71db867f03ce4d71a29e92155f07ab87.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6180/master.m3u8,vod-no-autorizado
-Rakuten TV Drama Movies (1080p),Movies,https://a7089c89d85f453d850c4a1518b43076.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6092/master.m3u8,vod-no-autorizado
-Rakuten TV Family Movies (1080p),Family;Movies,https://b0d59c8c98974e708e5ccb9a27cdfdfc.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6205/master.m3u8,vod-no-autorizado
-Rakuten TV Top Movies (1080p),Movies,https://ff335120300e4742a2b135ee9a9e7df8.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-5983/master.m3u8,vod-no-autorizado
 Ranchenato TV (1080p),Music,http://181.78.12.119:16123/play/ch15/index.m3u8,no-https;ip-directa
 RCN HD2 (1080p),General,http://181.78.14.26:4000/play/a07m/index.m3u8,no-https;ip-directa
 RCN Mas (1080p),Entertainment,http://45.224.96.220:18000/play/a098/index.m3u8,no-https;ip-directa
@@ -530,7 +511,7 @@ Sun Channel (720p),Travel,http://168.196.127.137:6001/play/a06p/index.m3u8,no-ht
 Sundance TV (Spain),Movies,https://cdn.stmify.com/zapitv/stream/SUNDANCE_TV/sundance_hd.mpd,vod-no-autorizado
 Super Cable,Entertainment,http://191.102.39.254:5000/live/5up3r5/playlist.m3u8,no-https;ip-directa
 SUR TV Itapua,General,http://45.170.130.224:8000/play/a036/index.m3u8?hls,no-https;ip-directa
-SV+ (720p),General,http://45.167.2.101:8000/play/a0qx/index.m3u8,no-https;ip-directa
+SV+ (720p),General,http://186.33.26.18:8000/play/a0qx/index.m3u8,no-https;ip-directa
 Tarima TV (720p),Music,http://190.122.104.210:5080/LiveApp/streams/tarima.m3u8,no-https;ip-directa
 TC Television (1080p),General,http://45.224.97.181:9999/TC/index.m3u8,no-https;ip-directa
 TCM Latin America (1080p),Undefined,http://181.78.14.26:4000/play/a04d/index.m3u8,no-https;ip-directa
@@ -568,8 +549,8 @@ Televen (1080p),General,http://38.134.250.110:8000/play/a02i/index.m3u8,no-https
 Television Publica (1080p),General,http://190.128.214.97:64333/play/a008/index.m3u8,no-https;ip-directa
 Television Tarapoto (1080p),General,http://45.5.57.58:8000/play/a038/index.m3u8,no-https;ip-directa
 The New Detectives LatAm,Series,https://jmp2.uk/plu-5ea71d48af1d0b0007d837f4.m3u8,vod-no-autorizado
-Tigo Sports (El Salvador) (1080p),Sports,http://45.167.2.101:8000/play/a0pp/index.m3u8,no-https;ip-directa
 Tigo Sports (Honduras) (1080p),Sports,http://168.196.127.137:6001/play/a0ay/index.m3u8,no-https;ip-directa
+TL+ (1080p),Animation;Entertainment;Series,https://cdn.40mediagroup.com/live/c7eds/TLMasSV/SA_LIVE_hls_enc/master.m3u8,vod-no-autorizado
 TLC Latin America (1080p),Lifestyle,http://38.134.250.110:8000/play/a00n/index.m3u8,no-https;ip-directa;tv-pago/adulto
 Tlnovelas Latin America (1080p),Series,http://138.121.15.230:9002/TELENOVELAS/index.m3u8,no-https;ip-directa;vod-no-autorizado
 Tlnovelas Mexico (1080p),Series,http://167.249.23.102:8000/play/a0g8/index.m3u8,no-https;ip-directa;vod-no-autorizado
