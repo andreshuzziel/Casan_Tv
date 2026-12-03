@@ -204,8 +204,9 @@ Antena 3,España,http://179.60.224.196:8000/play/a0f2/index.m3u8,no-https;ip-dir
 Antena 3[Opc.2],España,http://181.224.255.210:8001/play/a0rc/index.m3u8?hls,no-https;ip-directa
 NORTEvisión,España,http://amaru.dyndns.org:8870/0.m3u8,no-https
 Alcarria TV[Opc.2],España,http://217.182.77.27/live/alcarriatv-livestream.m3u8,no-https;ip-directa
-Animash,Anime,http://38.7.195.44:8000/play/a0ce,no-https;ip-directa
+Animash,Anime,http://181.78.121.15:8000/play/a00h/index.m3u8,no-https;ip-directa
 Animash [Opc.2],Anime,http://38.210.105.10:8000/play/a07p/index.m3u8,no-https;ip-directa
+Anime TV (BR),Anime,http://190.108.93.156:1234/play/estr/index.m3u8,no-https;ip-directa
 Canal Locomotion - Primera señal [No 24/7],Anime,http://146.19.49.197:81/live/loco.m3u8,no-https;ip-directa
 AnimeZone TV [No 24/7](América Latina),Anime,http://animezonetv.net/hls/stream.m3u8,no-https
 Anime XTV [No 24/7],Anime,http://animezonetv.net:81/live_hls/animetest/index.m3u8,no-https
@@ -261,7 +262,7 @@ Cindie Lite,Cine / Películas,https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/s
 Runtime Español,Cine / Películas,https://run-rt-uh-roku.otteravision.com/run/rt_uh/rt_uh.m3u8,vod-no-autorizado
 Bjgtjme Películas Gratis,Cine / Películas,https://76af1d7e277b46a58a41c188c3ea4117.mediatailor.us-east-1.amazonaws.com/v1/master/f4e8c53a8367a5b58e20ce054ea3ce25a3e904d3/Samsung-es_BjgtjmePeliculasGratis/playlist.m3u8,vod-no-autorizado
 Creo Latino,Cine / Películas,https://live-evg5.tv360.bitel.com.pe/bitel/CreoLatinoSRT/playlist.m3u8,vod-no-autorizado
-Cine Estrella,Cine / Películas,https://aegis-cloudfront-1.tubi.video/e1921b21-6cd6-4b21-bb46-832cbb74485c/playlist.m3u8,vod-no-autorizado
+Cine Estrella,Cine / Películas,https://amg00567-estrellamedia-cineestrella-lgus-urymg.amagi.tv/playlist/amg00567-estrellamedia-cineestrella-lgus/playlist.m3u8,vod-no-autorizado
 Latino Classic TV,Cine / Películas,https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4d419a88-a62c-496f-b8a1-984e746f8259/manifest.m3u8,vod-no-autorizado
 Cine en Español,Cine / Películas,https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3b76-64e6e46f27a915f9b5184e9a.m3u8?X-Plex-Token=aodMBFfiWQ9a_wrQtBsJ,vod-no-autorizado
 Todo Cine,Cine / Películas,https://aegis-cloudfront-1.tubi.video/be9224ff-0bff-440d-aa84-40afcb2150b5/playlist.m3u8,vod-no-autorizado
@@ -522,8 +523,9 @@ Lifetime SD [Opc.3],Entretenimiento Premium,http://45.186.254.75:8000/play/a0h6/
 CityTV SD,Entretenimiento Premium,http://186.148.182.83:8000/play/a08e/index.m3u8,no-https;ip-directa
 CityTV SD [Opc.2],Entretenimiento Premium,http://186.148.175.138:8000/play/a075,no-https;ip-directa
 CityTV SD [Opc.3],Entretenimiento Premium,http://152.231.29.139:8000/play/a0fr/index.m3u8,no-https;ip-directa
+Canal 9 SD (Nicaragua),Entretenimiento Premium,http://179.60.224.196:8000/play/a0ge/index.m3u8,no-https;ip-directa
 Canal 9,Entretenimiento Premium,http://181.119.83.235:8000/play/C062/index.m3u8,no-https;ip-directa
-Canal 9,Entretenimiento Premium,http://190.97.251.144:8000/play/a02g/index.m3u8,no-https;ip-directa
+Canal 9 [Opc.2],Entretenimiento Premium,http://190.97.251.144:8000/play/a02g/index.m3u8,no-https;ip-directa
 Nueve,Entretenimiento Premium,http://38.65.175.84:8000/play/a0ql/index.m3u8,no-https;ip-directa
 MTV HD,Entretenimiento Premium,http://201.240.104.137:8000/play/mtvm/index.m3u8,no-https;ip-directa;tv-pago/adulto
 MTV HD [Opc.2],Entretenimiento Premium,http://181.79.87.130:8000/play/a0en/index.m3u8,no-https;ip-directa;tv-pago/adulto
