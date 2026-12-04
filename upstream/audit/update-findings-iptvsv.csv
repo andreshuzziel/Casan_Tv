@@ -180,7 +180,6 @@ Ciudad Magazine HD (Buenos Aires) [No 24/7] [Opc.3],Argentina,http://200.219.40.
 CineAR [Geo-Blocked],Argentina,http://181.209.105.115:2525/play/cinear/index.m3u8,no-https;ip-directa
 CineAR [Opc.2],Argentina,http://200.50.155.180:8010/play/a0h12/index.m3u8,no-https;ip-directa
 SNT Paraguay HD [Opc.2],Paraguay,http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/113.m3u8,no-https;ip-directa
-SNT Paraguay HD [Opc.3],Paraguay,http://45.170.130.224:8000/play/a013/index.m3u8,no-https;ip-directa
 GEN Paraguay HD,Paraguay,http://45.170.130.224:8000/play/a04j/index.m3u8,no-https;ip-directa
 Paraguay TV SD [Opc.2],Paraguay,http://45.170.130.224:8000/play/a02r/index.m3u8,no-https;ip-directa
 C9N HD [Opc.2],Paraguay,http://181.79.87.130:8000/play/a0c1/index.m3u8,no-https;ip-directa
@@ -246,6 +245,7 @@ MAXC Family TV,Cine / Películas,https://183.giatvcdn.com/giatvplayout7/giatv-20
 MAXC Comedy TV,Cine / Películas,https://183.giatvcdn.com/giatvplayout7/giatv-208730/playlist.m3u8,vod-no-autorizado
 El 70 TV [No 24/7](Rep. Dominicana),Cine / Películas,https://183.giatvcdn.com/giatv/giatv-cnal70tv/cnal70tv/playlist.m3u8,vod-no-autorizado
 Fillka TV,Cine / Películas,https://live-evg5.tv360.bitel.com.pe/bitel/fillka/playlist.m3u8,vod-no-autorizado
+AllyTV,Cine / Películas,https://micanal.ovh/livestreams/142.RZYR3NWFIHKH.m3u8,vod-no-autorizado
 Tele Clásicos,Cine / Películas,https://183.giatvcdn.com/giatvplayout7/giatv-211454/playlist.m3u8,vod-no-autorizado
 MultiVox Accion,Cine / Películas,https://stmv6.voxtvhd.com.br/cineaccion/cineaccion/playlist.m3u8,vod-no-autorizado
 Imagen Universal (Rep. Dominicana),Cine / Películas,https://imagenuniversaltv.net:3771/live/iutvlive.m3u8,tv-pago/adulto;vod-no-autorizado
@@ -265,7 +265,7 @@ Creo Latino,Cine / Películas,https://live-evg5.tv360.bitel.com.pe/bitel/CreoLat
 Cine Estrella,Cine / Películas,https://amg00567-estrellamedia-cineestrella-lgus-urymg.amagi.tv/playlist/amg00567-estrellamedia-cineestrella-lgus/playlist.m3u8,vod-no-autorizado
 Latino Classic TV,Cine / Películas,https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4d419a88-a62c-496f-b8a1-984e746f8259/manifest.m3u8,vod-no-autorizado
 Cine en Español,Cine / Películas,https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3b76-64e6e46f27a915f9b5184e9a.m3u8?X-Plex-Token=aodMBFfiWQ9a_wrQtBsJ,vod-no-autorizado
-Todo Cine,Cine / Películas,https://aegis-cloudfront-1.tubi.video/be9224ff-0bff-440d-aa84-40afcb2150b5/playlist.m3u8,vod-no-autorizado
+Todo Cine,Cine / Películas,https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3b76-644c446d7472b186783f359e.m3u8?x-plex-token=PAJPssNuqYz84qKe6xog,vod-no-autorizado
 Cine de Horror,Cine / Películas,https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3b76-64e6e2f04a5e9b4cedc6d52b.m3u8?x-plex-token=aodMBFfiWQ9a_wrQtBsJ,vod-no-autorizado
 Cine de Terror Español,Cine / Películas,https://183.giatvcdn.com/giatvplayout7/giatv-211420/playlist.m3u8,vod-no-autorizado
 TerrorTV,Cine / Películas,https://183.giatvcdn.com/giatvplayout7/giatv-212244/playlist.m3u8,vod-no-autorizado
@@ -538,6 +538,7 @@ Xtra TV [No 24/7](Rep. Dominicana),Entretenimiento / Cine / Series,https://edge.
 Los Simpson Latino,Entretenimiento / Cine / Series,https://183.giatvcdn.com/ssh101/ssh101/simptestnews/playlist.m3u8,vod-no-autorizado
 El Chavo TV,Entretenimiento / Cine / Series,https://183.giatvcdn.com/giatvplayout7/giatv-211465/playlist.m3u8,vod-no-autorizado
 Chespirito TV,Entretenimiento / Cine / Series,https://183.giatvcdn.com/giatvplayout7/giatv-211111/playlist.m3u8,vod-no-autorizado
+Ultra TV Digital,Entretenimiento / Cine / Series,https://micanal.ovh/livestreams/82.Y5V0JHNSYGDA.m3u8,vod-no-autorizado
 Sicarios y Acción (YouTube),Entretenimiento / Cine / Series,https://www.youtube.com/watch?v=fTi3aTD7JxM,vod-no-autorizado
 Rastro TV (Youtube),Entretenimiento / Cine / Series,https://www.youtube.com/watch?v=5m_jgcS79UQ,vod-no-autorizado
 Enchufe TV (Youtube),Entretenimiento / Cine / Series,https://www.youtube.com/watch?v=4-fLGJ-UI9Y,vod-no-autorizado
@@ -744,8 +745,7 @@ Disney Channel HD (Opc.1),Infantiles,http://205.235.6.29:8000/play/a0zp/index.m3
 Disney Channel HD (Opc.2),Infantiles,http://181.224.255.210:8001/play/a0oe/index.m3u8?hls,no-https;ip-directa;tv-pago/adulto
 Disney Channel HD (Opc.3),Infantiles,http://181.225.190.242:8000/play/a01e,no-https;ip-directa;tv-pago/adulto
 Disney Channel HD (Opc.4),Infantiles,http://45.186.254.75:8000/play/a0ck/index.m3u8,no-https;ip-directa;tv-pago/adulto
-Disney Channel HD (Opc.5),Infantiles,http://45.134.141.161:2200/ARG/Disney_Channel/index.m3u8,no-https;ip-directa;tv-pago/adulto
-Disney Channel SD (opc.6),Infantiles,http://181.143.237.211:85/tsfile/live/1063_1.m3u8?key=txiptv&playlive=1&authid=0,no-https;ip-directa;tv-pago/adulto
+Disney Channel SD (opc.5),Infantiles,http://181.143.237.211:85/tsfile/live/1063_1.m3u8?key=txiptv&playlive=1&authid=0,no-https;ip-directa;tv-pago/adulto
 Dreamswork HD,Infantiles,http://181.225.190.242:8000/play/a01h,no-https;ip-directa
 Dreamswork HD (Opc.2),Infantiles,http://186.148.175.138:8000/play/a08e,no-https;ip-directa
 Tooncast (Opc.1),Infantiles,http://181.224.255.210:8001/play/a0ou/index.m3u8?hls,no-https;ip-directa

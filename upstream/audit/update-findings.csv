@@ -1,7 +1,7 @@
 canal,grupo,url,flags
 13T (720p),Series,https://origin.dpsgo.com/ssai/event/f4TrySe8SoiGF8Lu3EIq1g/master.m3u8,vod-no-autorizado
 Canal 13 (Chile) (1080p),General,http://15.204.246.24:8080/Canal13HD/index.m3u8,no-https;ip-directa
-Cartoon Network Latin America South Pacific (576p),Animation;Kids,http://45.167.1.138:8000/play/a00w,no-https;ip-directa;tv-pago/adulto
+Cartoon Network Latin America South Pacific (1080p),Animation;Kids,https://cdnbarinas.tvzamora.com/cartoon_network/index.m3u8,tv-pago/adulto
 ChileVision (1080p),General,http://15.204.246.24:8080/CHVHD/index.m3u8,no-https;ip-directa
 Cinecanal Pacific (1080p),Movies,http://138.121.15.230:9002/CINECANAL/index.m3u8,no-https;ip-directa;tv-pago/adulto;vod-no-autorizado
 Comedy Central Latin America (1080p),Comedy,http://190.93.224.42/COMEDY-CENTRAL/index.m3u8,no-https;ip-directa
