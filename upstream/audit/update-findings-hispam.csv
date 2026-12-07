@@ -22,6 +22,26 @@ Aneflix Live (720p),Movies,https://stream-cdn-iad.vaughnsoft.net/play/live_a_nef
 Animal Planet Latin America (1080p),Documentary,http://190.128.214.97:64333/play/a01n/index.m3u8,no-https;ip-directa
 Antena 1 (Peru) (1080p),General,http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/antenauno.stream/playlist.m3u8,no-https
 Antena 3 Internacional (1080p),General,http://138.59.177.78:9999/play/a08q/index.m3u8,no-https;ip-directa
+ANTENNA 2000s Movies,Movies,https://live.antenna-tv.com/2000s/index.m3u8,vod-no-autorizado
+ANTENNA Adventure,Movies,https://live.antenna-tv.com/priklyucheniya/index.m3u8,vod-no-autorizado
+ANTENNA Amoral,Movies,https://live.antenna-tv.com/amoral/index.m3u8,vod-no-autorizado
+ANTENNA Cartoons,Animation,https://live.antenna-tv.com/multfilmy/index.m3u8,tv-pago/adulto
+ANTENNA China & Hong Kong,Movies,https://live.antenna-tv.com/kitay/index.m3u8,vod-no-autorizado
+ANTENNA Crime,Movies,https://live.antenna-tv.com/kriminal-film/index.m3u8,vod-no-autorizado
+ANTENNA Detective,Movies,https://live.antenna-tv.com/detektivy/index.m3u8,vod-no-autorizado
+ANTENNA Disaster Movies,Movies,https://live.antenna-tv.com/katastrofy/index.m3u8,vod-no-autorizado
+ANTENNA Epics & Legends,Movies,https://live.antenna-tv.com/epos/index.m3u8,vod-no-autorizado
+ANTENNA Fantasy,Movies,https://live.antenna-tv.com/fentezi/index.m3u8,vod-no-autorizado
+ANTENNA German Cinema,Movies,https://live.antenna-tv.com/nemeckoe/index.m3u8,vod-no-autorizado
+ANTENNA History Movies,Movies,https://live.antenna-tv.com/istoriya/index.m3u8,tv-pago/adulto;vod-no-autorizado
+ANTENNA Horror,Movies,https://live.antenna-tv.com/uzhasy/index.m3u8,vod-no-autorizado
+ANTENNA Korean Cinema,Movies,https://live.antenna-tv.com/koreyskoe/index.m3u8,vod-no-autorizado
+ANTENNA Mafia & Gangsters,Movies,https://live.antenna-tv.com/mafiya/index.m3u8,vod-no-autorizado
+ANTENNA Martial Arts,Movies,https://live.antenna-tv.com/boevye-iskusstva/index.m3u8,vod-no-autorizado
+ANTENNA Monsters & Zombies,Movies,https://live.antenna-tv.com/monstry/index.m3u8,vod-no-autorizado
+ANTENNA New Releases,Movies,https://live.antenna-tv.com/novinki/index.m3u8,vod-no-autorizado
+ANTENNA War,Movies,https://live.antenna-tv.com/voennye/index.m3u8,vod-no-autorizado
+ANTENNA Westerns,Movies,https://live.antenna-tv.com/vesterny/index.m3u8,vod-no-autorizado
 ANTV (Venezuela) (720p),Legislative,http://181.78.8.199:8000/play/a0fo/index.m3u8,no-https;ip-directa
 Asi es mi Pueblo TV (720p),General,http://190.181.61.93:8000/play/a00g/index.m3u8,no-https;ip-directa
 ATB (1080p),General,http://186.33.57.100:8000/play/a2sm/index.m3u8,no-https;ip-directa
@@ -66,11 +86,13 @@ Canal 5 (Mexico) XET-TDT (1080p),General,http://45.5.118.152:8000/play/a03i/inde
 Canal 5 (Uruguay) (720p),General,https://tinyurl.com/canal5uy,url-sospechosa
 Canal 5 El Lider (720p),General,http://186.33.26.18:8000/play/a0s4/index.m3u8,no-https;ip-directa
 Canal 6 (Costa Rica) (720p),General,http://45.5.118.188:8000/play/a02x/index.m3u8,no-https;ip-directa
+Canal 6 (El Salvador) (576p),General,http://186.33.57.100:8000/play/a1x9/index.m3u8,no-https;ip-directa
 Canal 6 (Nicaragua) (480p) [Not 24/7],General,http://138.117.4.70:8075/Canal06_CooTel/playlist.m3u8,no-https;ip-directa
 Canal 7 (720p),General,http://181.119.177.253:8000/play/a03n/index.m3u8,no-https;ip-directa
 Canal 8 Mar del Plata (720p) [Not 24/7],Undefined,https://canal8mdq.unpocodeawita.workers.dev,no-https
 Canal 8 Sincelejo (720p),General,http://181.78.21.38:8000/play/a0df/index.m3u8,no-https;ip-directa
 Canal 9 Resistencia (720p),General,http://coninfo.net:1935/9linklivert/smil:9linkmultibr.smil/playlist.m3u8,no-https
+Canal 10 (El Salvador) (1080p),General,http://186.33.57.100:8000/play/a1xa/index.m3u8,no-https;ip-directa
 Canal 10 Cancun (720p) [Not 24/7],Undefined,http://stream2.dynalias.com:1935/live/tvlive1/playlist.m3u8,no-https
 Canal 11 (Costa Rica) (720p),General,http://45.5.117.188:8000/play/a02w/index.m3u8,no-https;ip-directa
 Canal 11 (Guatemala) (1080p),General,http://168.228.44.241:9999/play/a01m/index.m3u8,no-https;ip-directa
@@ -90,7 +112,7 @@ Canal Guia ABE (1080p),General,http://190.181.61.93:8000/play/a00q/index.m3u8,no
 Canal Infantil (1080p),Kids,http://179.1.196.222:9000/play/a02y/index.m3u8,no-https;ip-directa
 Canal Institucional (1080p),General,http://190.61.47.54:8000/play/a00v/index.m3u8,no-https;ip-directa
 Canal IPe (720p),Family,http://187.102.210.46/IPE/index.m3u8,no-https;ip-directa
-Canal N (576p),News,http://190.108.91.206:9050/play/a0bd/index.m3u8,no-https;ip-directa
+Canal N (1080p),News,http://38.250.174.39:8199/play/a03o/index.m3u8,no-https;ip-directa
 Canal RCN (1080p),General,http://38.134.250.110:8000/play/a00i/index.m3u8,no-https;ip-directa
 Canal TRO (1080p),General,http://138.94.3.106:8000/play/a07i/index.m3u8,no-https;ip-directa
 Canal Womtv (720p),Entertainment,https://live.amelbatv.co:81/womtvlive/index.m3u8,tv-pago/adulto
@@ -178,6 +200,7 @@ E! Latin America Mexico (720p),Entertainment;News,http://72.1.184.5:8089/play/a0
 Ecuador TV (1080p),General,http://45.224.97.181:9999/EcuadorTV/index.m3u8,no-https;ip-directa
 Ecuavisa (1080p),General,http://45.171.108.253:8888/ECUAVISA/index.m3u8,no-https;ip-directa
 Educanal (1080p),Education,http://190.128.214.97:64333/play/a011/index.m3u8,no-https;ip-directa
+El Canal del Futbol (576p),Sports,http://186.33.57.100:8000/play/a2bk/index.m3u8,no-https;ip-directa
 El Canal Feliz (720p),Entertainment,http://streaming.multicontenidos.cl:8081/live/canalfeliz/playlist.m3u8,no-https
 El Gourmet (1080p),Cooking,http://15.204.246.24:8080/ElGourmetHD/index.m3u8,no-https;ip-directa
 El Mundo del Campo (1080p),Outdoor,http://181.78.21.38:8000/play/a040/index.m3u8,no-https;ip-directa
@@ -204,6 +227,7 @@ ESPN Premium,Sports,http://45.134.141.161:2200/ARG/ESPN_Premium_Argentina_HD/tra
 ESPN Premium HD (1080p),Sports,http://158.172.155.130:8000/play/a0ao/index.m3u8,no-https;ip-directa;tv-pago/adulto
 Euro Indie Music Chart TV (360p),Music,http://178.33.224.197:1935/euroindiemusic/euroindiemusic/playlist.m3u8,no-https;ip-directa
 Europa Europa (1080p),Series,http://38.252.238.18:8000/play/a01d/index.m3u8,no-https;ip-directa;vod-no-autorizado
+EWTN (United States) Latin America (1080p),Religious,http://38.250.174.39:8199/play/a02y/index.m3u8,no-https;ip-directa
 Exitosa TV (1080p),News,http://190.93.224.42/EXITOSA/index.m3u8,no-https;ip-directa
 F10 HD (720p),General,http://15.204.246.24:8080/F10HD/index.m3u8,no-https;ip-directa
 Film & Arts (1080p),Movies,http://15.204.246.24:8080/FilmArtsHD/index.m3u8,no-https;ip-directa;vod-no-autorizado
@@ -258,6 +282,7 @@ iCarly LatAm,Series,https://jmp2.uk/plu-620ff0a01f9e8700076c6f9d.m3u8,vod-no-aut
 Iglesia Del Camino (480p) [Not 24/7],Religious,http://streamingcontrol.com:1935/ectv/ectv/playlist.m3u8,no-https
 Imagen Universal TV,General,https://imagenuniversaltv.net:3771/live/iutvlive.m3u8,tv-pago/adulto
 Investiga,Series,https://jmp2.uk/plu-5dcde27ffae9520009c0c75a.m3u8,vod-no-autorizado
+Investigation Discovery Latin America (1080p),Documentary,http://38.250.174.39:8199/play/a03f/index.m3u8,no-https;ip-directa;tv-pago/adulto
 Investigation Discovery Latin America South,Documentary,http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/41.m3u8,no-https;ip-directa;tv-pago/adulto
 IVC (480p),General,http://200.59.191.177:8000/play/a00j/index.m3u8,no-https;ip-directa
 IVC Panregional (1080p),General,http://186.33.57.100:8000/play/a25t/index.m3u8,no-https;ip-directa
