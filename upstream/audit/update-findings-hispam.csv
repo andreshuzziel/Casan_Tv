@@ -11,7 +11,6 @@ ABC-TV Paraguay,News,http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/
 Abya Yala TV (720p),General,http://15.204.246.24:8080/AbyaYalaTvHD/index.m3u8,no-https;ip-directa
 Acapulco Shore,Series,https://jmp2.uk/plu-61a52615cbef2500072876e2.m3u8,vod-no-autorizado
 Adrenalina Pura TV (720p),Movies,https://jmp2.uk/plu-61b793ccf571b80007b7a610.m3u8,vod-no-autorizado
-Al Jazeera English HD (576p),News,http://stream.mcquack.net/131/index.m3u8,no-https
 Allegro HD (1080p),Music,http://158.172.155.130:8000/play/a0dn/index.m3u8,no-https;ip-directa
 AlternaTV (720p) [Not 24/7],Culture;Documentary;Entertainment;General;Movies;Music,https://tv.alterna.ar/web/live.m3u8,vod-no-autorizado
 AMC Latin America (1080p),Movies,http://15.204.246.24:8080/AMCHD/index.m3u8,no-https;ip-directa;tv-pago/adulto;vod-no-autorizado
@@ -227,6 +226,7 @@ ESPN Premium,Sports,http://45.134.141.161:2200/ARG/ESPN_Premium_Argentina_HD/tra
 ESPN Premium HD (1080p),Sports,http://158.172.155.130:8000/play/a0ao/index.m3u8,no-https;ip-directa;tv-pago/adulto
 Euro Indie Music Chart TV (360p),Music,http://178.33.224.197:1935/euroindiemusic/euroindiemusic/playlist.m3u8,no-https;ip-directa
 Europa Europa (1080p),Series,http://38.252.238.18:8000/play/a01d/index.m3u8,no-https;ip-directa;vod-no-autorizado
+European Racing Channel,Sports,http://144.2.90.144:8001/1:0:19:1F0E:2E:55:300000:0:0:0,no-https;ip-directa
 EWTN (United States) Latin America (1080p),Religious,http://38.250.174.39:8199/play/a02y/index.m3u8,no-https;ip-directa
 Exitosa TV (1080p),News,http://190.93.224.42/EXITOSA/index.m3u8,no-https;ip-directa
 F10 HD (720p),General,http://15.204.246.24:8080/F10HD/index.m3u8,no-https;ip-directa
@@ -276,7 +276,6 @@ History Latin America (1080p),Documentary,http://15.204.246.24:8080/HistoryHD/in
 History Latin America South,Documentary,http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/37.m3u8,no-https;ip-directa;tv-pago/adulto
 Hits 360 TV (720p) [Not 24/7],Music,http://cm.hostlagarto.com:8081/hits360tv/hits360HD.myStream/playlist.m3u8,no-https
 Hogar TV (1080p),Lifestyle,http://181.78.211.244:8005/play/a06w/index.m3u8,no-https;ip-directa
-Hola! TV Latin America (1080p),Entertainment,http://15.204.246.24:8080/HOLATVHD/index.m3u8,no-https;ip-directa
 HTV (720p),Music,http://45.171.64.30:6060/play/a012/index.m3u8,no-https;ip-directa
 iCarly LatAm,Series,https://jmp2.uk/plu-620ff0a01f9e8700076c6f9d.m3u8,vod-no-autorizado
 Iglesia Del Camino (480p) [Not 24/7],Religious,http://streamingcontrol.com:1935/ectv/ectv/playlist.m3u8,no-https
