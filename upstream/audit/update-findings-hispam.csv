@@ -196,8 +196,7 @@ DUST (1080p),Movies,https://dqi7ayt2o24fn.cloudfront.net/playlist.m3u8,vod-no-au
 E! Latin America (1080p),Entertainment;News,http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/entertainment.stream/playlist.m3u8,no-https
 E! Latin America Colombia (1080p),Entertainment;News,http://38.134.250.110:8000/play/a00x/index.m3u8,no-https;ip-directa
 E! Latin America Mexico (720p),Entertainment;News,http://72.1.184.5:8089/play/a05d/index.m3u8,no-https;ip-directa
-Ecuador TV (1080p),General,http://45.224.97.181:9999/EcuadorTV/index.m3u8,no-https;ip-directa
-Ecuavisa (1080p),General,http://45.171.108.253:8888/ECUAVISA/index.m3u8,no-https;ip-directa
+Ecuavisa (1080p),General,http://186.33.57.100:8000/play/a2cl/index.m3u8,no-https;ip-directa
 Educanal (1080p),Education,http://190.128.214.97:64333/play/a011/index.m3u8,no-https;ip-directa
 El Canal del Futbol (576p),Sports,http://186.33.57.100:8000/play/a2bk/index.m3u8,no-https;ip-directa
 El Canal Feliz (720p),Entertainment,http://streaming.multicontenidos.cl:8081/live/canalfeliz/playlist.m3u8,no-https
@@ -248,7 +247,7 @@ Fox Sports HD,Sports,http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/
 FuegoTV (1080p),News,http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/fuegotv.stream/playlist.m3u8,no-https
 FUTV (1080p),Sports,http://45.228.234.9:8000/play/a06o/index.m3u8,no-https;ip-directa
 FX Latin America (1080p),Entertainment,http://15.204.246.24:8080/FXHD/index.m3u8,no-https;ip-directa
-Gamavision (1080p),General,http://45.224.97.181:9999/Gamavision/index.m3u8,no-https;ip-directa
+Gamavision (1080p),General,http://181.78.211.244:8000/play/a0a2/index.m3u8,no-https;ip-directa
 GAMTV.cr (720p),General,https://v2.azulstream.com:8081/gamtv/gamtv/index.m3u8,tv-pago/adulto
 Gigavision (1080p),Undefined,http://158.172.155.130:8000/play/a0e7/index.m3u8,no-https;ip-directa
 Gigavision La Paz (1080p),Undefined,http://190.181.61.93:8000/play/a00i/index.m3u8,no-https;ip-directa
@@ -291,7 +290,7 @@ Juntos TV (Peru) (1080p),General,http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/ju
 Justicia TV (Peru) (1080p),Legislative,http://190.93.224.42/JUSTICIA-TV/index.m3u8,no-https;ip-directa
 Kanal D Drama (1080p),Entertainment,http://190.93.224.42/KANAL-D-DRAMA/index.m3u8,no-https;ip-directa
 Karibena (720p),Music,http://187.102.210.46/KARIBENA/index.m3u8,no-https;ip-directa
-KCHTV (1080p),General,http://iptv.kchtv.video.makrodigital.com:8081/kchtv/iptv/playlist.m3u8,no-https
+KBS World (576p),General,http://31.148.48.15/KBS_World/index.m3u8,no-https;ip-directa
 Kenan & Kel,Series,https://jmp2.uk/plu-5fcea93ffcf94500071c4b2f.m3u8,vod-no-autorizado
 L1 (1080p),Sports,http://45.4.1.201:8000/play/a1ai/index.m3u8,no-https;ip-directa
 L1 Max (1080p),Sports,http://190.93.224.42/LIGA-1-MAX/index.m3u8,no-https;ip-directa
@@ -369,7 +368,6 @@ Nuestra Tele Internacional (1080p),General,http://45.173.231.22:8000/play/a0cr/i
 Nuevo Tiempo TV (1080p),Religious,http://190.181.61.93:8000/play/a00o/index.m3u8,no-https;ip-directa
 Numeros,Series,https://jmp2.uk/plu-67f960680072d6b187a0682e.m3u8,vod-no-autorizado
 Oasis Television (720p) [Not 24/7],General,http://vcp1.myplaytv.com/oasistv/oasistv/playlist.m3u8,no-https
-Oromar TV (1080p),General,http://45.224.97.181:9999/Oromar/index.m3u8,no-https;ip-directa
 Ovacion TV (720p) [Not 24/7],Sports,http://cdn2.ujjina.com:1935/iptvovacion1/liveovacion1tv/playlist.m3u8,no-https
 Pakapaka (1080p),Kids,http://138.59.227.20:8000/play/a05t/index.m3u8,no-https;ip-directa
 Palenque TV (576p),General,http://15.204.246.24:8080/PalenqueTVSD/index.m3u8,no-https;ip-directa
@@ -434,12 +432,13 @@ Red Uno La Paz (1080p),General,http://190.181.61.93:8000/play/a003/index.m3u8,no
 RedADvenir TV (1080p),Undefined,http://186.33.57.100:8000/play/a2q0/index.m3u8,no-https;ip-directa
 Regional TV Yaguaron (1080p),General,http://190.128.214.97:64333/play/a05o/index.m3u8,no-https;ip-directa
 Rhema TV (1080p),Religious,http://45.166.93.156:9999/play/a0ff/index.m3u8,no-https;ip-directa
+Riah TV (720p),Classic;Comedy;Movies,https://tv.riahstudio.com/live.m3u8,vod-no-autorizado
 Rock & Pop (1080p),Music,http://190.128.214.97:64333/play/a032/index.m3u8,no-https;ip-directa
 RPP TV (1080p),News,http://190.93.224.42/RPP/index.m3u8,no-https;ip-directa
 RT en Espanol (1080p),News,http://15.204.246.24:8080/RTHD/index.m3u8,no-https;ip-directa
 RTP (Bolivia) (1080p),General,http://190.181.61.93:8000/play/a00n/index.m3u8,no-https;ip-directa
-RTS (1080p),General,http://45.171.108.253:8888/RTS/index.m3u8,no-https;ip-directa
-RTU (1080p),News,http://45.224.97.181:9999/RTU/index.m3u8,no-https;ip-directa
+RTS (1080p),General,http://186.33.57.100:8000/play/a19l/index.m3u8,no-https;ip-directa
+RTU (1080p),News,http://186.33.57.100:8000/play/a22c/index.m3u8,no-https;ip-directa
 Rumba TV (1080p),Music,http://38.134.250.110:8000/play/a01p/index.m3u8,no-https;ip-directa
 Rumbo Minero TV (1080p),General,http://38.87.224.19:2220/play/a049/index.m3u8,no-https;ip-directa
 Santa Fe Canal (1080p),Undefined,https://canalsantaferts.argtelemax.workers.dev,no-https
@@ -469,13 +468,13 @@ SUR TV Itapua,General,http://45.170.130.224:8000/play/a036/index.m3u8?hls,no-htt
 SV+ (720p),General,http://186.33.26.18:8000/play/a0qx/index.m3u8,no-https;ip-directa
 Svoboda,Undefined,http://88.212.15.50/live/svoboda/index.m3u8,no-https;ip-directa
 Tarima TV (720p),Music,http://190.122.104.210:5080/LiveApp/streams/tarima.m3u8,no-https;ip-directa
-TC Television (1080p),General,http://45.224.97.181:9999/TC/index.m3u8,no-https;ip-directa
+TC Television (1080p),General,http://186.33.57.100:8000/play/a2bd/index.m3u8,no-https;ip-directa
 TCM Latin America (1080p),Undefined,http://181.78.14.26:4000/play/a04d/index.m3u8,no-https;ip-directa
 TCM Latin America South (1080p),Undefined,http://45.171.64.30:6060/play/a014/index.m3u8,no-https;ip-directa
 Tele Amiga (720p),Culture,http://200.122.223.13:55000/play/tele-amiga-ses-6/index.m3u8,no-https;ip-directa
 Tele Uno (720p) [Not 24/7],Undefined,http://tv.teleunotv.cr:1935/TVUNO/TVUNO/playlist.m3u8,no-https
 Tele Vid (1080p),Religious,http://200.122.223.13:55000/play/a01n/index.m3u8,no-https;ip-directa
-Teleamazonas (1080p),General,http://45.171.108.253:8888/TELEAMAZONAS/index.m3u8,no-https;ip-directa
+Teleamazonas (1080p),General,http://45.224.97.181:9999/Teleamazonas/index.m3u8,no-https;ip-directa
 Teleantioquia (1080p),General,http://138.121.15.230:9002/TELEANTIOQUIA/index.m3u8,no-https;ip-directa
 Teleantioquia Plus (1080p),General,http://200.122.223.13:55000/play/teleantioquia-go-tdt/index.m3u8,no-https;ip-directa
 TeleAragua (480p),General,http://45.173.198.59:8080/hls/nginx3.m3u8?tla=,no-https;ip-directa
@@ -546,7 +545,7 @@ TV Universal Ecuador (720p),Religious,https://cdn.mycloudstream.io/hls/live/broa
 TV Universal Uruguay,Religious,https://stream.universal.org.uy/hls/0/stream.m3u8,tv-pago/adulto
 TV Universitaria (720p),Undefined,http://190.181.61.93:8000/play/a006/index.m3u8,no-https;ip-directa
 TVAgro (1080p),Outdoor,http://190.61.47.54:8000/play/a01k/index.m3u8,no-https;ip-directa
-TVC (Ecuador) (1080p),General,http://45.224.97.181:9999/TVC/index.m3u8,no-https;ip-directa
+TVC (Ecuador) (1080p),General,http://186.33.57.100:8000/play/a19k/index.m3u8,no-https;ip-directa
 TVE Star (576p),Series,https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_576.m3u8,vod-no-autorizado
 TVE Star HD (1080p),Series,https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_1080.m3u8,vod-no-autorizado
 TVes (1080p),General,http://45.226.205.96:48000/play/a0dn/index.m3u8,no-https;ip-directa
@@ -581,7 +580,6 @@ Vea Canal (720p),Undefined,http://181.78.106.127:5000/play/ca090/index.m3u8,no-h
 Venevision (576p),General,http://181.78.8.199:8000/play/a0if/index.m3u8,no-https;ip-directa
 Venezolana de Television (480p),General,http://200.59.191.177:8000/play/a0l5/index.m3u8,no-https;ip-directa
 Via X (576p),Undefined,http://45.170.130.224:8000/play/a025/index.m3u8,no-https;ip-directa
-VitoTVO (1080p),Undefined,http://iptv.vitotvo.video.makrodigital.com:8081/vitotvo/iptv/playlist.m3u8,no-https
 VivaTV (1080p),General,http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/vivatv.stream/playlist.m3u8,no-https
 Vive (576p),Education,http://200.59.191.177:8000/play/a0l6/index.m3u8,no-https;ip-directa
 Vive TV (1080p),General,http://192.144.113.132:1935/live/ViveTV/playlist.m3u8,no-https;ip-directa

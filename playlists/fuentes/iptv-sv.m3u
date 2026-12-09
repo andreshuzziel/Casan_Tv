@@ -109,8 +109,8 @@ https://stream.meteorito.cloud:1947/canal6/smil:canal6.smil/playlist.m3u8
 https://cdn-us-east-prod-ingest-infra-dacast-com.akamaized.net/f84e45d42c07da1e7f6bf863d9447b7d/index.m3u8
 #EXTINF:-1 #EXTINF:-1 tvg-logo="https://gia.tv/streams/logo/212071.jpg?1788401700" group-title="Guatemala",World TV [No 24/7]
 https://183.giatvcdn.com/giatv/giatv-worldtvgt/worldtvgt/playlist.m3u8
-#EXTINF:-1 #EXTINF:-1 tvg-logo="https://i.imgur.com/2CB5ezq.png" group-title="Honduras",HCH HD (Nacional)
-https://live.streamhch.com/live/streams/hch1.m3u8
+#EXTINF:-1 #EXTINF:-1 tvg-logo="https://i.imgur.com/2CB5ezq.png" group-title="Honduras",HCH SD (Nacional) [YouTube]
+https://www.youtube.com/watch?v=YpETdXwXnQ4
 #EXTINF:-1 #EXTINF:-1 tvg-logo="https://i.imgur.com/2CB5ezq.png" group-title="Honduras",HCH HD (Nacional) [Dailymotion]
 https://www.dailymotion.com/video/x81za5c
 #EXTINF:-1 #EXTINF:-1 tvg-id="Canal5.hn" tvg-logo="https://i.imgur.com/4hEYFa9.png" group-title="Honduras",Canal 5 El Líder HD (Nacional)
@@ -577,6 +577,8 @@ https://www.dailymotion.com/video/xaekt76
 https://canal11saltatv.unpocodeawita.workers.dev/
 #EXTINF:-1 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Telefe_%28nuevo_logo%29.png/960px-Telefe_%28nuevo_logo%29.png" group-title="Argentina",Telefe Salta HD [Kick] [No 24/7] (Argentina)
 https://kick.com/eloncetv
+#EXTINF:-1 #EXTINF:-1 tvg-id="AmericaTV.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Am%C3%A9rica_TV_%28Nuevo_logo_Junio_2020%29.png/500px-Am%C3%A9rica_TV_%28Nuevo_logo_Junio_2020%29.png" group-title="Argentina",America TV [YouTube]
+https://www.youtube.com/watch?v=zcWXboTnous
 #EXTINF:-1 #EXTINF:-1 tvg-logo="https://i.imgur.com/YqTNXDf.png" group-title="Argentina",Canal 2 Misiones (Misiones)
 https://nd106.republicaservers.com:4433/hls/canal2misioness/index.m3u8
 #EXTINF:-1 #EXTINF:-1 tvg-logo="https://i.imgur.com/bd2afET.png" group-title="Argentina",Canal 3 Las Heras [No 24/7](Santa Cruz)
@@ -612,7 +614,7 @@ https://stmvideo6.livecastv.com/oncestream/oncestream/playlist.m3u8
 #EXTINF:-1 #EXTINF:-1 tvg-logo="https://i.imgur.com/yYExcq1.jpg" group-title="Argentina",Canal 11 de la Costa [No 24/7](Mar de Ajó - Buenos Aires)
 https://vivo.solumedia.com:19360/dadaproductora/dadaproductora.m3u8
 #EXTINF:-1 #EXTINF:-1 tvg-logo="https://i.imgur.com/VYcTRbd.png" group-title="Argentina",Canal 12 Puerto Madryn (Chubut)
-https://nd106.republicaservers.com:4433/hls/c7827/index.m3u8
+https://nd106.republicaservers.com/hls/c7827/index.m3u8
 #EXTINF:-1 #EXTINF:-1 tvg-logo="https://i.imgur.com/HXRpRlK.png" group-title="Argentina",Canal 21 Posadas (Misiones)
 https://iptv.ixfo.com.ar:30443/c21tv/hd/c21tv/playlist.m3u8
 #EXTINF:-1 #EXTINF:-1 tvg-id="NetTV.ar" tvg-logo="https://i.imgur.com/IhJ0BjF.png" group-title="Argentina",Net TV HD (Buenos Aires) No 24/7]
@@ -1697,6 +1699,8 @@ https://d2glyu450vvghm.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 https://v2.tustreaming.cl/fantasiatv/index.m3u8
 #EXTINF:-1 #EXTINF:-1 tvg-logo="https://neotv.energeek.cl/assets/img/channels/planetaTV-music.png" group-title="Música",Planeta TV [No 24/7](Chile)
 https://tls-cl.cdnz.cl/planetatv/live/playlist.m3u8
+#EXTINF:-1 #EXTINF:-1 tvg-logo="https://i.imgur.com/8wDMgmB.jpg" group-title="Música",La Perla Radio TV (Ecuador) [Not 24/7]
+https://eu1.servers10.com:8081/8068/index.m3u8
 #EXTINF:-1 #EXTINF:-1 tvg-logo="https://i.imgur.com/a97MaV2.png" group-title="Música",Radio Monumental TV (Ecuador) [Not 24/7]
 https://cloud37.ecuatel.com/monumentaltv/live/manifest.m3u8
 #EXTINF:-1 #EXTINF:-1 tvg-logo="https://i.imgur.com/JqaW7Ei.png" group-title="Música",MegaBox (Nicaragua) [No 24/7]
@@ -1734,7 +1738,7 @@ https://becfa822.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZn
 #EXTINF:-1 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_%282025%29.svg/960px-FIFA%2B_%282025%29.svg.png" group-title="FIFA+",FIFA+ (IT) (Internacional)
 https://af7e4455.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctaXRfRklGQVBsdXNJdGFsaWFuX0hMUw/playlist.m3u8
 #EXTINF:-1 #EXTINF:-1 tvg-logo="https://canvas-lb.tubitv.com/opts/0Wqdtb7VjWAc4Q==/c01bd1fb-966f-47e7-b382-fbbf9889e620/CHgQeDoFMS4xLjlAAQ==" group-title="FOX",FOX (TUBI CEAM)
-https://b.tubi1.apollo.adrise.io/live/fox-2-j8fvmx.m3u8
+https://d.tubi1.apollo.adrise.io/live/fox-tubi-ydqrsr.m3u8
 #EXTINF:-1 #EXTINF:-1 group-title="FOX" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/FOX_Deportes_logo.png/960px-FOX_Deportes_logo.png",Fox (TUBI Internacional)
 https://live-manifest.production-public.tubi.io/live/d906efca-1302-4e29-b0d9-9a1d7a305d69/playlist.m3u8
 #EXTINF:-1 #EXTINF:-1 tvg-logo="https://i.imgur.com/WLSauIE.png" group-title="Deportes",SBT (BR)
