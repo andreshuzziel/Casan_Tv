@@ -563,8 +563,9 @@ NSTV (Cúcuta / Norte de Santander / Colombia),Entretenimiento / Cine / Series,h
 Canal 4 Posadas (Misiones / Argentina),Entretenimiento / Cine / Series,https://iptv.ixfo.com.ar:30443/live/C4POS/playlist.m3u8,vod-no-autorizado
 Like TV Folklore (Perú - Nacional),Entretenimiento / Cine / Series,https://play.folkloretv.pe/StreamSD/index.m3u8,vod-no-autorizado
 Mi Televisión,Entretenimiento / Cine / Series,https://mitv.getstreamhosting.com:1936/live/live/playlist.m3u8,vod-no-autorizado
-LA TELE HD,Entretenimiento / Cine / Series,http://190.108.83.69:8000/play/a0cr/index.m3u8,no-https;ip-directa;vod-no-autorizado
+LA TELE HD,Entretenimiento / Cine / Series,http://181.66.249.246:8000/play/a04q/index.m3u8,no-https;ip-directa;vod-no-autorizado
 LA TELE HD [Opc.2],Entretenimiento / Cine / Series,http://186.148.196.100:8000/play/a022,no-https;ip-directa;vod-no-autorizado
+LA TELE HD [Opc.3],Entretenimiento / Cine / Series,http://190.119.112.28:8000/play/a07y/index.m3u8,no-https;ip-directa;vod-no-autorizado
 Telemar (Ecuador - Esmeraldas),Entretenimiento / Cine / Series,https://cloudpro.servidoresdestream.com:8081/8020/index.m3u8,vod-no-autorizado
 RSelvaTV (Perú - Pucallpa - Ucayali),Entretenimiento / Cine / Series,https://live.obslivestream.com/selvatv/index.m3u8,vod-no-autorizado
 VNP (Lima),Entretenimiento / Cine / Series,https://videoserver.tmcreativos.com:19360/visionnoticias/visionnoticias.m3u8,vod-no-autorizado
@@ -597,9 +598,9 @@ Thema Vive Kanal Drama[Opc.3],Entretenimiento / Cine / Series,http://181.119.177
 Rebelde,Entretenimiento / Cine / Series,https://jmp2.uk/stvp-ES3600001Y7,vod-no-autorizado
 Todo Drama,Entretenimiento / Cine / Series,https://jmp2.uk/stvp-ES440000327,vod-no-autorizado
 Canela Secretos,Entretenimiento / Cine / Series,https://amg00658-amg00658c117-canelatv-us-11650.playouts.now.amagi.tv/ts-us-e2-n1/playlist/amg00658-canelamediafast-channele-canelatvus/playlist.m3u8,vod-no-autorizado
-Cheaters en Español,Entretenimiento / Cine / Series,https://live-manifest.production-public.tubi.io/live/eca7fc67-ab6a-4d29-a25f-d8d77b7467a4/playlist.m3u8,vod-no-autorizado
-FilmRise Crímenes Verdaderos,Entretenimiento / Cine / Series,https://live-manifest.production-public.tubi.io/live/957d00c2-f581-4ec1-a49f-f571ad30faa8/playlist.m3u8,vod-no-autorizado
-FilmRise Series Gratis,Entretenimiento / Cine / Series,https://live-manifest.production-public.tubi.io/live/5b66e78a-fc9e-4ffb-bbb0-00d4d2af2c53/playlist.m3u8,vod-no-autorizado
+Cheaters en Español,Entretenimiento / Cine / Series,https://d.tubi1.apollo.adrise.io/live/cheaters-en-espanol-zwk8li.m3u8,vod-no-autorizado
+FilmRise Crímenes Verdaderos,Entretenimiento / Cine / Series,https://a.tubi1.apollo.adrise.io/live/filmrise-crimenes-verdaderos-i7he8e.m3u8,vod-no-autorizado
+FilmRise Series Gratis,Entretenimiento / Cine / Series,https://a.tubi1.apollo.adrise.io/live/filmrise-series-gratis-wrqzkt.m3u8,vod-no-autorizado
 TV Lobo Durango (Durango / México),Entretenimiento / Cine / Series,https://5ca9af4645e15.streamlock.net/lobodurango/videolobodurango/playlist.m3u8,vod-no-autorizado
 TravelXP (ES),Entretenimiento / Cine / Series,https://fa20e8a40a8149a2b7e14b7ed1bd4432.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/LG-es_TravelXP-1/playlist.m3u8,vod-no-autorizado
 ON TV,Entretenimiento / Cine / Series,https://183.giatvcdn.com/giatv/giatv-Ontv/Ontv/playlist.m3u8,vod-no-autorizado
@@ -760,6 +761,7 @@ EXATV SD,Música,http://181.119.177.253:8000/play/a0ef/index.m3u8,no-https;ip-di
 FMH KIZZY,Música,http://181.78.21.171:8000/play/a09d/index.m3u8,no-https;ip-directa
 MTV 80s,Música,http://190.83.9.222:8000/play/ca057/index.m3u8,no-https;ip-directa;tv-pago/adulto
 MTV 00s,Música,http://181.78.88.113:9800/play/a09l/index.m3u8,no-https;ip-directa;tv-pago/adulto
+XITE HITS TV,Música,://xite-rakuten.amagi.tv/playlist.m3u8,no-https
 RumbaTV HD,Música,http://191.97.55.72:8000/play/a0035/index.m3u8,no-https;ip-directa
 RumbaTV HD(OPC.2),Música,http://200.48.65.77:8000/play/a01z,no-https;ip-directa
 Video Tour Channel,Música,http://k4.usastreams.com/videotour/videotour/playlist.m3u8,no-https

@@ -50,7 +50,7 @@ https://guastream.com:3905/stream/play.m3u8
 #EXTINF:-1 #EXTINF:-1 tvg-id="Guatevision.gt" tvg-logo="https://i.imgur.com/mbmHPnO.png" group-title="Guatemala",Guatevisión HD
 https://mdstrm.com/live-stream-playlist/69f8df22a762c9b1ab3eabca.m3u8
 #EXTINF:-1 #EXTINF:-1 tvg-logo="https://i.imgur.com/Cgy4TbN.png" group-title="Guatemala",TeveGlobo Xela HD [No 24/7] (Quetzaltenango)
-https://giatv.bozztv.com/giatv/giatv-tevegloboxela/tevegloboxela/chunks.m3u8
+https://183.giatvcdn.com/giatv/giatv-tevegloboxela/tevegloboxela/playlist.m3u8
 #EXTINF:-1 #EXTINF:-1 tvg-logo="https://www.telecostaescuintla.com/gallery_gen/f57408fa00aca6d969248be4b56b48e6.png" group-title="Guatemala",Telecosta HD [No 24/7]
 https://tv91.hostingnuclear.com:19360/telecosta/telecosta.m3u8
 #EXTINF:-1 #EXTINF:-1 tvg-logo="https://i.postimg.cc/3J6SnMWp/como-antes.png" group-title="Guatemala",Como Antes TV HD
@@ -1962,7 +1962,7 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=16196
 #EXTINF:-1 #EXTINF:-1 group-title="FreeTV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/ae3965b3-8f25-47e2-b662-d855b45440dc/FreeTVSureno_cover_1920x1080_-_Ralph_Campillo.jpg",FreeTV Sureño
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=16201
 #EXTINF:-1 #EXTINF:-1 group-title="FreeTV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/9a55c004-93af-4da6-83e7-b272648ea971/FreeTVDrama_cover_1920x1080_-_Ralph_Campillo.jpg",FreeTV Drama
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=16198&content_channel=FreeTV&content_language=es&livestream=1&id=19353&override_expiration=1500&sign=YCYIcagQbCkvVJbr48HsjqfQvh9LtKC3pmb%2BY9xhhSU%3D
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=16198
 #EXTINF:-1 #EXTINF:-1 tvg-logo="https://images.plex.tv/photo?size=large-1920&scale=1&url=https:%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2F16a5a06f-8a9e-4364-bce5-56f228f88c17%2FFreeTVHorror_cover_1920x1080_-_Ralph_Campillo.jpg" group-title="FreeTV",FreeTV Terror
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=16194
 #EXTINF:-1 #EXTINF:-1 group-title="FreeTV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/b9a70547-ded2-4a10-8285-15cfc67382e7/FreeTV_live__1_.jpg",FreeTV Live
